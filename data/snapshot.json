@@ -4,8 +4,8 @@
   "unit": "억원",
   "areaMin": 84,
   "areaMaxExclusive": 85,
-  "updated": "2026-12-06T03:17:44.088Z",
-  "lastAttempt": "2026-12-06T03:17:44.088Z",
+  "updated": "2026-12-06T17:57:02.636Z",
+  "lastAttempt": "2026-12-06T17:57:02.636Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -14798,7 +14798,7 @@
       "kind": "sale",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
@@ -14854,7 +14854,7 @@
       "kind": "rent",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -14980,14 +14980,14 @@
       "kind": "sale",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
@@ -15071,7 +15071,7 @@
       "kind": "rent",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15120,14 +15120,14 @@
       "kind": "sale",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15141,14 +15141,14 @@
       "kind": "rent",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15232,7 +15232,7 @@
       "kind": "sale",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
@@ -15274,7 +15274,7 @@
       "kind": "rent",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15295,7 +15295,7 @@
       "kind": "rent",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15435,7 +15435,7 @@
       "kind": "rent",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:28.395852+00:00",
+      "checkedAt": "2026-12-06T17:56:46.362433+00:00",
       "complete": true
     },
     {
@@ -15456,7 +15456,7 @@
       "kind": "sale",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
@@ -15470,7 +15470,7 @@
       "kind": "sale",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
@@ -15498,7 +15498,7 @@
       "kind": "sale",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-06T03:17:14.967641+00:00",
+      "checkedAt": "2026-12-06T17:56:39.412484+00:00",
       "complete": true
     },
     {
