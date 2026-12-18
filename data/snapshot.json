@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-18T01:30:43.967Z",
-  "lastAttempt": "2026-12-18T01:30:43.967Z",
+  "lastAttempt": "2026-12-18T09:43:37.222Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -15537,9 +15537,11 @@
       "complete": true
     }
   ],
-  "coverageErrors": [],
+  "coverageErrors": [
+    "collect-rent-exports.py"
+  ],
   "sourceStatus": {
-    "prices": "available",
+    "prices": "stale",
     "announcements": "partial",
     "listings": "not_connected"
   },
