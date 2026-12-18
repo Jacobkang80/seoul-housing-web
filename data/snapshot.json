@@ -4,8 +4,8 @@
   "unit": "억원",
   "areaMin": 84,
   "areaMaxExclusive": 85,
-  "updated": "2026-12-17T09:57:41.160Z",
-  "lastAttempt": "2026-12-17T09:57:41.160Z",
+  "updated": "2026-12-18T01:30:43.967Z",
+  "lastAttempt": "2026-12-18T01:30:43.967Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -1705,11 +1705,11 @@
       "district": "강남구",
       "month": "2026-02",
       "sale": 27.204762,
-      "rent": 10.180791,
+      "rent": 10.157806,
       "saleCount": 21,
-      "rentCount": 145,
+      "rentCount": 146,
       "saleSumManwon": 5713000,
-      "rentSumManwon": 14762147,
+      "rentSumManwon": 14830397,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -1719,11 +1719,11 @@
       "district": "강남구",
       "month": "2026-03",
       "sale": 30.932222,
-      "rent": 9.982466,
+      "rent": 9.96854,
       "saleCount": 27,
-      "rentCount": 175,
+      "rentCount": 177,
       "saleSumManwon": 8351700,
-      "rentSumManwon": 17469316,
+      "rentSumManwon": 17644316,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -1761,11 +1761,11 @@
       "district": "강남구",
       "month": "2026-06",
       "sale": 28.916905,
-      "rent": 10.552239,
+      "rent": 10.546903,
       "saleCount": 42,
-      "rentCount": 175,
+      "rentCount": 177,
       "saleSumManwon": 12145100,
-      "rentSumManwon": 18466418,
+      "rentSumManwon": 18668018,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -1802,11 +1802,11 @@
     {
       "district": "강남구",
       "month": "2026-09",
-      "sale": 26.05,
+      "sale": 26.5525,
       "rent": 10.92265,
-      "saleCount": 21,
+      "saleCount": 20,
       "rentCount": 124,
-      "saleSumManwon": 5470500,
+      "saleSumManwon": 5310500,
       "rentSumManwon": 13544086,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
@@ -1817,11 +1817,11 @@
       "district": "강남구",
       "month": "2026-10",
       "sale": 30.996364,
-      "rent": 11.459209,
+      "rent": 11.423119,
       "saleCount": 44,
-      "rentCount": 180,
+      "rentCount": 182,
       "saleSumManwon": 13638400,
-      "rentSumManwon": 20626576,
+      "rentSumManwon": 20790076,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -1831,11 +1831,11 @@
       "district": "강남구",
       "month": "2026-11",
       "sale": 30.896667,
-      "rent": 11.244643,
+      "rent": 11.202692,
       "saleCount": 30,
-      "rentCount": 136,
+      "rentCount": 138,
       "saleSumManwon": 9269000,
-      "rentSumManwon": 15292715,
+      "rentSumManwon": 15459715,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -1844,12 +1844,12 @@
     {
       "district": "강남구",
       "month": "2026-12",
-      "sale": 28.2,
-      "rent": 10.746371,
-      "saleCount": 2,
-      "rentCount": 66,
-      "saleSumManwon": 564000,
-      "rentSumManwon": 7092605,
+      "sale": 27.133333,
+      "rent": 11.048739,
+      "saleCount": 3,
+      "rentCount": 71,
+      "saleSumManwon": 814000,
+      "rentSumManwon": 7844605,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -3567,11 +3567,11 @@
       "district": "광진구",
       "month": "2026-03",
       "sale": 14.845625,
-      "rent": 8.048108,
+      "rent": 7.995132,
       "saleCount": 16,
-      "rentCount": 74,
+      "rentCount": 76,
       "saleSumManwon": 2375300,
-      "rentSumManwon": 5955600,
+      "rentSumManwon": 6076300,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -3595,11 +3595,11 @@
       "district": "광진구",
       "month": "2026-05",
       "sale": 17.612667,
-      "rent": 7.981116,
+      "rent": 7.966891,
       "saleCount": 54,
-      "rentCount": 75,
+      "rentCount": 76,
       "saleSumManwon": 9510840,
-      "rentSumManwon": 5985837,
+      "rentSumManwon": 6054837,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -3679,11 +3679,11 @@
       "district": "광진구",
       "month": "2026-11",
       "sale": 19.918182,
-      "rent": 8.215414,
+      "rent": 8.216557,
       "saleCount": 11,
-      "rentCount": 73,
+      "rentCount": 74,
       "saleSumManwon": 2191000,
-      "rentSumManwon": 5997252,
+      "rentSumManwon": 6080252,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -3693,11 +3693,11 @@
       "district": "광진구",
       "month": "2026-12",
       "sale": null,
-      "rent": 7.166921,
+      "rent": 7.290042,
       "saleCount": 0,
-      "rentCount": 24,
+      "rentCount": 26,
       "saleSumManwon": 0,
-      "rentSumManwon": 1720061,
+      "rentSumManwon": 1895411,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -5415,11 +5415,11 @@
       "district": "동작구",
       "month": "2026-03",
       "sale": 15.19625,
-      "rent": 7.714108,
+      "rent": 7.706338,
       "saleCount": 72,
-      "rentCount": 181,
+      "rentCount": 182,
       "saleSumManwon": 10941300,
-      "rentSumManwon": 13962535,
+      "rentSumManwon": 14025535,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -5457,11 +5457,11 @@
       "district": "동작구",
       "month": "2026-06",
       "sale": 16.455833,
-      "rent": 7.723052,
+      "rent": 7.697728,
       "saleCount": 66,
-      "rentCount": 163,
+      "rentCount": 164,
       "saleSumManwon": 10860850,
-      "rentSumManwon": 12588574,
+      "rentSumManwon": 12624274,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -5513,11 +5513,11 @@
       "district": "동작구",
       "month": "2026-10",
       "sale": 16.507037,
-      "rent": 7.571055,
+      "rent": 7.577385,
       "saleCount": 54,
-      "rentCount": 186,
+      "rentCount": 185,
       "saleSumManwon": 8913800,
-      "rentSumManwon": 14082162,
+      "rentSumManwon": 14018162,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -5540,12 +5540,12 @@
     {
       "district": "동작구",
       "month": "2026-12",
-      "sale": 20.2,
-      "rent": 7.767543,
-      "saleCount": 3,
-      "rentCount": 49,
-      "saleSumManwon": 606000,
-      "rentSumManwon": 3806096,
+      "sale": 20.175,
+      "rent": 7.70527,
+      "saleCount": 4,
+      "rentCount": 54,
+      "saleSumManwon": 807000,
+      "rentSumManwon": 4160846,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -7263,11 +7263,11 @@
       "district": "마포구",
       "month": "2026-03",
       "sale": 14.399744,
-      "rent": 8.066116,
+      "rent": 8.053947,
       "saleCount": 39,
-      "rentCount": 153,
+      "rentCount": 156,
       "saleSumManwon": 5615900,
-      "rentSumManwon": 12341158,
+      "rentSumManwon": 12564158,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -7375,11 +7375,11 @@
       "district": "마포구",
       "month": "2026-11",
       "sale": 17.918462,
-      "rent": 8.531836,
+      "rent": 8.539011,
       "saleCount": 26,
-      "rentCount": 120,
+      "rentCount": 121,
       "saleSumManwon": 4658800,
-      "rentSumManwon": 10238203,
+      "rentSumManwon": 10332203,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -7388,12 +7388,12 @@
     {
       "district": "마포구",
       "month": "2026-12",
-      "sale": 16.2,
-      "rent": 7.774594,
-      "saleCount": 1,
-      "rentCount": 63,
-      "saleSumManwon": 162000,
-      "rentSumManwon": 4897994,
+      "sale": 20.35,
+      "rent": 7.878324,
+      "saleCount": 2,
+      "rentCount": 66,
+      "saleSumManwon": 407000,
+      "rentSumManwon": 5199694,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9111,11 +9111,11 @@
       "district": "서초구",
       "month": "2026-03",
       "sale": 26.9875,
-      "rent": 11.648354,
+      "rent": 11.619483,
       "saleCount": 24,
-      "rentCount": 160,
+      "rentCount": 161,
       "saleSumManwon": 6477000,
-      "rentSumManwon": 18637367,
+      "rentSumManwon": 18707367,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9153,11 +9153,11 @@
       "district": "서초구",
       "month": "2026-06",
       "sale": 28.673333,
-      "rent": 12.14499,
+      "rent": 12.063547,
       "saleCount": 45,
-      "rentCount": 192,
+      "rentCount": 195,
       "saleSumManwon": 12903000,
-      "rentSumManwon": 23318380,
+      "rentSumManwon": 23523917,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9167,11 +9167,11 @@
       "district": "서초구",
       "month": "2026-07",
       "sale": 28.915625,
-      "rent": 11.369544,
+      "rent": 11.400253,
       "saleCount": 32,
-      "rentCount": 169,
+      "rentCount": 170,
       "saleSumManwon": 9253000,
-      "rentSumManwon": 19214530,
+      "rentSumManwon": 19380430,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9181,11 +9181,11 @@
       "district": "서초구",
       "month": "2026-08",
       "sale": 27.522,
-      "rent": 9.650314,
+      "rent": 9.653947,
       "saleCount": 25,
-      "rentCount": 180,
+      "rentCount": 179,
       "saleSumManwon": 6880500,
-      "rentSumManwon": 17370565,
+      "rentSumManwon": 17280565,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9209,11 +9209,11 @@
       "district": "서초구",
       "month": "2026-10",
       "sale": 33.075,
-      "rent": 11.30074,
+      "rent": 11.262752,
       "saleCount": 36,
-      "rentCount": 206,
+      "rentCount": 208,
       "saleSumManwon": 11907000,
-      "rentSumManwon": 23279525,
+      "rentSumManwon": 23426525,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9223,11 +9223,11 @@
       "district": "서초구",
       "month": "2026-11",
       "sale": 32.707778,
-      "rent": 12.249745,
+      "rent": 12.326558,
       "saleCount": 36,
-      "rentCount": 116,
+      "rentCount": 119,
       "saleSumManwon": 11774800,
-      "rentSumManwon": 14209704,
+      "rentSumManwon": 14668604,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -9237,11 +9237,11 @@
       "district": "서초구",
       "month": "2026-12",
       "sale": null,
-      "rent": 12.321459,
+      "rent": 12.279435,
       "saleCount": 0,
-      "rentCount": 71,
+      "rentCount": 75,
       "saleSumManwon": 0,
-      "rentSumManwon": 8748236,
+      "rentSumManwon": 9209576,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -10959,11 +10959,11 @@
       "district": "성동구",
       "month": "2026-03",
       "sale": 17.277632,
-      "rent": 8.256552,
+      "rent": 8.260288,
       "saleCount": 38,
-      "rentCount": 198,
+      "rentCount": 199,
       "saleSumManwon": 6565500,
-      "rentSumManwon": 16347973,
+      "rentSumManwon": 16437973,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -11071,11 +11071,11 @@
       "district": "성동구",
       "month": "2026-11",
       "sale": 17.968696,
-      "rent": 8.666638,
+      "rent": 8.646799,
       "saleCount": 23,
-      "rentCount": 113,
+      "rentCount": 114,
       "saleSumManwon": 4132800,
-      "rentSumManwon": 9793301,
+      "rentSumManwon": 9857351,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -11085,11 +11085,11 @@
       "district": "성동구",
       "month": "2026-12",
       "sale": 18.5,
-      "rent": 8.186136,
+      "rent": 8.167776,
       "saleCount": 1,
-      "rentCount": 42,
+      "rentCount": 46,
       "saleSumManwon": 185000,
-      "rentSumManwon": 3438177,
+      "rentSumManwon": 3757177,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -12807,11 +12807,11 @@
       "district": "송파구",
       "month": "2026-03",
       "sale": 21.415857,
-      "rent": 8.869128,
+      "rent": 8.833262,
       "saleCount": 70,
-      "rentCount": 329,
+      "rentCount": 332,
       "saleSumManwon": 14991100,
-      "rentSumManwon": 29179430,
+      "rentSumManwon": 29326430,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -12877,11 +12877,11 @@
       "district": "송파구",
       "month": "2026-08",
       "sale": 20.956415,
-      "rent": 9.486616,
+      "rent": 9.467521,
       "saleCount": 53,
-      "rentCount": 185,
+      "rentCount": 184,
       "saleSumManwon": 11106900,
-      "rentSumManwon": 17550239,
+      "rentSumManwon": 17420239,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -12904,12 +12904,12 @@
     {
       "district": "송파구",
       "month": "2026-10",
-      "sale": 23.2105,
-      "rent": 9.737545,
-      "saleCount": 80,
-      "rentCount": 283,
-      "saleSumManwon": 18568400,
-      "rentSumManwon": 27557252,
+      "sale": 23.17519,
+      "rent": 9.719319,
+      "saleCount": 79,
+      "rentCount": 286,
+      "saleSumManwon": 18308400,
+      "rentSumManwon": 27797252,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -12919,11 +12919,11 @@
       "district": "송파구",
       "month": "2026-11",
       "sale": 24.404839,
-      "rent": 10.008942,
+      "rent": 9.99938,
       "saleCount": 62,
-      "rentCount": 243,
+      "rentCount": 245,
       "saleSumManwon": 15131000,
-      "rentSumManwon": 24321730,
+      "rentSumManwon": 24498480,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -12932,12 +12932,12 @@
     {
       "district": "송파구",
       "month": "2026-12",
-      "sale": 21.785714,
-      "rent": 10.492376,
-      "saleCount": 7,
-      "rentCount": 112,
-      "saleSumManwon": 1525000,
-      "rentSumManwon": 11751461,
+      "sale": 20.7,
+      "rent": 10.392603,
+      "saleCount": 8,
+      "rentCount": 124,
+      "saleSumManwon": 1656000,
+      "rentSumManwon": 12886828,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -14781,247 +14781,23 @@
       "district": "용산구",
       "month": "2026-12",
       "sale": null,
-      "rent": 7.98037,
+      "rent": 8.19,
       "saleCount": 0,
-      "rentCount": 27,
+      "rentCount": 28,
       "saleSumManwon": 0,
-      "rentSumManwon": 2154700,
+      "rentSumManwon": 2293200,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
       "unit": "억원"
     }
   ],
-  "recordCount": 257541,
+  "recordCount": 257615,
   "coverage": [
     {
       "kind": "sale",
-      "district": "마포구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
+      "district": "동작구",
       "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "강남구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "동작구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:39:59.037252+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:39:53.166377+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2023,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2019,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "강남구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2016,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2023,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2023,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2016,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
@@ -15035,294 +14811,7 @@
     {
       "kind": "sale",
       "district": "용산구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2019,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
       "year": 2016,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:39:50.777680+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "광진구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2023,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "강남구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "용산구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2017,
-      "checkedAt": "2026-11-01T08:40:00.283619+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "강남구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "송파구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:39:48.099938+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2016,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서울8구",
-      "year": 2025,
-      "checkedAt": "2026-11-01T08:39:41.197208+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2019,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2016,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2021,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "동작구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "강남구",
-      "year": 2018,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "성동구",
-      "year": 2020,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "서초구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2019,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "강남구",
-      "year": 2016,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "rent",
-      "district": "마포구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "마포구",
-      "year": 2022,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "광진구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "서초구",
-      "year": 2019,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
@@ -15335,29 +14824,64 @@
     },
     {
       "kind": "sale",
-      "district": "강남구",
-      "year": 2022,
+      "district": "서초구",
+      "year": 2024,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "강남구",
-      "year": 2020,
+      "district": "동작구",
+      "year": 2023,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "서울8구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:00.283619+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
       "year": 2019,
-      "checkedAt": "2026-11-01T08:39:55.525709+00:00",
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "용산구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "송파구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2021,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "강남구",
-      "year": 2023,
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2021,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
@@ -15370,16 +14894,170 @@
     },
     {
       "kind": "sale",
-      "district": "동작구",
+      "district": "서초구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
       "year": 2021,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "광진구",
-      "year": 2019,
+      "district": "서초구",
+      "year": 2016,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2023,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2021,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서초구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "광진구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "마포구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2016,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
       "complete": true
     },
     {
@@ -15392,34 +15070,83 @@
     {
       "kind": "sale",
       "district": "강남구",
-      "year": 2017,
+      "year": 2016,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
-      "year": 2024,
-      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
-      "complete": true
-    },
-    {
-      "kind": "sale",
-      "district": "송파구",
-      "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "동작구",
       "year": 2025,
-      "checkedAt": "2026-12-17T02:29:34.655945+00:00",
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2023,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2023,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2023,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "서초구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
       "year": 2016,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
@@ -15433,22 +15160,64 @@
     },
     {
       "kind": "rent",
+      "district": "서울8구",
+      "year": 2021,
+      "checkedAt": "2026-11-01T08:39:50.777680+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
       "district": "성동구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:21.947529+00:00",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "서초구",
-      "year": 2017,
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2020,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "성동구",
-      "year": 2019,
+      "year": 2016,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
@@ -15456,26 +15225,47 @@
       "kind": "sale",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "서초구",
-      "year": 2021,
+      "district": "마포구",
+      "year": 2022,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "성동구",
-      "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
+      "district": "송파구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서울8구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:39:55.525709+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "성동구",
+      "district": "서초구",
+      "year": 2023,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2016,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
       "year": 2018,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
@@ -15483,6 +15273,48 @@
     {
       "kind": "sale",
       "district": "서초구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "서초구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
       "year": 2020,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
@@ -15496,22 +15328,85 @@
     },
     {
       "kind": "sale",
-      "district": "강남구",
+      "district": "마포구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-17T09:57:13.401564+00:00",
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "성동구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "마포구",
+      "district": "성동구",
       "year": 2023,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
-      "district": "강남구",
+      "district": "송파구",
       "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2021,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2021,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "서초구",
+      "year": 2021,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
@@ -15524,15 +15419,120 @@
     },
     {
       "kind": "sale",
-      "district": "성동구",
-      "year": 2023,
+      "district": "강남구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "서초구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서울8구",
+      "year": 2018,
+      "checkedAt": "2026-11-01T08:39:59.037252+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2025,
+      "checkedAt": "2026-12-18T01:30:08.285029+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "서초구",
+      "year": 2017,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     },
     {
       "kind": "sale",
       "district": "동작구",
+      "year": 2017,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서울8구",
+      "year": 2025,
+      "checkedAt": "2026-11-01T08:39:41.197208+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
       "year": 2016,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2019,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "강남구",
+      "year": 2026,
+      "checkedAt": "2026-12-18T01:30:25.021063+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서울8구",
+      "year": 2022,
+      "checkedAt": "2026-11-01T08:39:48.099938+00:00",
+      "complete": true
+    },
+    {
+      "kind": "rent",
+      "district": "서울8구",
+      "year": 2020,
+      "checkedAt": "2026-11-01T08:39:53.166377+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2024,
+      "checkedAt": "2026-11-01T08:40:03.024408+00:00",
+      "complete": true
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2017,
       "checkedAt": "2026-11-01T08:40:03.024408+00:00",
       "complete": true
     }
@@ -15540,7 +15540,7 @@
   "coverageErrors": [],
   "sourceStatus": {
     "prices": "available",
-    "announcements": "error",
+    "announcements": "partial",
     "listings": "not_connected"
   },
   "announcements": [],
@@ -15551,14 +15551,14 @@
     {
       "url": "https://housing.seoul.go.kr/site/main/sh/publicSale/01/list",
       "publisher": "SH 공공분양",
-      "status": "error",
-      "message": "ValueError"
+      "scannedRows": 3,
+      "status": "ok"
     },
     {
       "url": "https://housing.seoul.go.kr/site/main/lh/publicSale/05/list?cnpCdNm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
       "publisher": "LH 공공분양",
-      "status": "error",
-      "message": "ValueError"
+      "scannedRows": 0,
+      "status": "ok"
     }
   ],
   "hostingSync": "github_pages"
