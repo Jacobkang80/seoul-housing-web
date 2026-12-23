@@ -1,4 +1,4 @@
-const CACHE='seoul-housing-web-v2';
+const CACHE='seoul-housing-web-v3';
 self.addEventListener('install',event=>{
   const assets=['./','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(name=>new Request(new URL(name,self.location.href),{cache:'reload'}));
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting()));
