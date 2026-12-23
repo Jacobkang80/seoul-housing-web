@@ -69,3 +69,38 @@ test('static export publishes calendar independently of stale real estate record
  const h=await fs.readFile('public/index.html','utf8');
  assert.deepEqual(JSON.parse(h.match(/<script id="seoul-data" type="application\/json">([\s\S]*?)<\/script>/)[1]).calendar,c);
 });
+
+test('the core ApplyHome filter is exactly the same eight monitored districts',async()=>{
+ const {CORE_DISTRICTS,DISTRICTS,calendarRows}=await import('./lib/domain.mjs');
+ assert.deepEqual(CORE_DISTRICTS,DISTRICTS);
+ const feed=fixtureCalendar();
+ for(const district of DISTRICTS)feed.events.push({...feed.events[0],id:district,district});
+ assert.deepEqual(new Set(calendarRows(feed,{date:'2026-12-23',district:'core'}).map(r=>r.district)),new Set(DISTRICTS));
+});
+test('successful scope refresh survives an unrelated failure, without erasing stale rows or falsifying dates',()=>{
+ const now=new Date('2026-12-23T03:00:00Z'),stamp='2026-12-23T02:50:00Z',oldStamp='2026-12-18T01:30:00Z';
+ const coverage=(kind,district,checkedAt)=>({kind,district,year:2026,checkedAt,complete:true});
+ const row=(district,month,sale,rent)=>({district,month,sale,rent,saleCount:sale?1:0,rentCount:rent?1:0,saleSumManwon:sale?sale*10000:0,rentSumManwon:rent?rent*10000:0});
+ const old={updated:oldStamp,coverage:[coverage('sale','마포구',oldStamp),coverage('rent','마포구',oldStamp),coverage('sale','성동구',oldStamp)],monthly84:[row('마포구','2026-12',20,9),row('마포구','2026-11',19,8),row('성동구','2026-12',17,null)]};
+ const prices={coverage:[coverage('sale','마포구',stamp),coverage('rent','마포구',oldStamp),coverage('sale','성동구','2026-12-17T00:00:00Z')],monthly84:[row('마포구','2026-12',21,1),row('성동구','2026-12',1,null)]};
+ const j=mergeSnapshot(old,prices,{},[{kind:'rent',district:'마포구',error:'HTTP 503'}],now);
+ assert.equal(j.updated,oldStamp);assert.equal(j.lastAttempt,now.toISOString());
+ assert.equal(j.sourceStatus.prices,'partial');
+ assert.equal(j.monthly84.find(r=>r.district==='마포구'&&r.month==='2026-12').sale,21);
+ assert.equal(j.monthly84.find(r=>r.district==='마포구'&&r.month==='2026-12').rent,9);
+ assert.equal(j.monthly84.find(r=>r.district==='마포구'&&r.month==='2026-11').sale,null);
+ assert.equal(j.monthly84.find(r=>r.district==='마포구'&&r.month==='2026-11').rent,8);
+ assert.equal(j.monthly84.find(r=>r.district==='성동구').sale,17);
+ assert.equal(j.recordCount,4);
+});
+test('full freshness can recover across separate successful runs but cannot be faked by a recent attempt',async()=>{
+ const {DISTRICTS,priceRefreshHealth}=await import('./lib/domain.mjs');
+ const stamp='2026-12-22T21:00:00Z',now=new Date('2026-12-23T03:00:00Z');
+ const coverage=[];for(const district of DISTRICTS){for(let year=2016;year<=2026;year++)coverage.push({kind:'sale',district,year,complete:true,checkedAt:stamp});coverage.push({kind:'rent',district,year:2026,complete:true,checkedAt:stamp})}for(let year=2016;year<2026;year++)coverage.push({kind:'rent',district:'서울8구',year,complete:true,checkedAt:stamp});
+ const old={updated:'2026-12-18T01:00:00Z',monthly84:[{district:'마포구',month:'2026-12',sale:20,saleCount:1}],coverage};
+ assert.equal(priceRefreshHealth(coverage,now).allFresh,true);
+ assert.equal(mergeSnapshot(old,{}, {},[],now).updated,new Date(stamp).toISOString());
+ coverage.find(c=>c.kind==='rent'&&c.district==='성동구'&&c.year===2026).checkedAt='2026-12-18T01:00:00Z';
+ assert.equal(priceRefreshHealth(coverage,now).rent,7);
+ assert.equal(mergeSnapshot(old,{}, {},[],now).updated,old.updated);
+});
