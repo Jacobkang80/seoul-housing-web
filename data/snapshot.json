@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-23T02:25:21.197Z",
-  "lastAttempt": "2026-12-23T02:28:30.089Z",
+  "lastAttempt": "2026-12-23T10:24:10.922Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -15537,10 +15537,108 @@
       "complete": true
     }
   ],
-  "coverageErrors": [],
+  "coverageErrors": [
+    "collect-rent-archives.py",
+    {
+      "kind": "sale",
+      "district": "서초구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "송파구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "강남구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "동작구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "마포구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "용산구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "광진구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "서초구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "송파구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "강남구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "마포구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "용산구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "동작구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "성동구",
+      "year": 2026,
+      "error": "URLError"
+    },
+    {
+      "kind": "rent",
+      "district": "광진구",
+      "year": 2026,
+      "error": "URLError"
+    }
+  ],
   "sourceStatus": {
-    "prices": "available",
-    "announcements": "partial",
+    "prices": "partial",
+    "announcements": "error",
     "listings": "not_connected"
   },
   "announcements": [],
@@ -15551,14 +15649,14 @@
     {
       "url": "https://housing.seoul.go.kr/site/main/sh/publicSale/01/list",
       "publisher": "SH 공공분양",
-      "scannedRows": 3,
-      "status": "ok"
+      "status": "error",
+      "message": "URLError"
     },
     {
       "url": "https://housing.seoul.go.kr/site/main/lh/publicSale/05/list?cnpCdNm=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
       "publisher": "LH 공공분양",
-      "scannedRows": 0,
-      "status": "ok"
+      "status": "error",
+      "message": "URLError"
     }
   ],
   "hostingSync": "github_pages"
