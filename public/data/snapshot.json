@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-25T02:37:52.794Z",
-  "lastAttempt": "2026-12-25T02:39:37.481Z",
+  "lastAttempt": "2026-12-25T10:41:47.568Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -14854,14 +14854,14 @@
       "kind": "rent",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
@@ -14931,7 +14931,7 @@
       "kind": "sale",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -14973,14 +14973,14 @@
       "kind": "rent",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
@@ -15001,7 +15001,7 @@
       "kind": "rent",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
@@ -15057,7 +15057,7 @@
       "kind": "sale",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15197,7 +15197,7 @@
       "kind": "sale",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15225,7 +15225,7 @@
       "kind": "sale",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15281,7 +15281,7 @@
       "kind": "sale",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15295,7 +15295,7 @@
       "kind": "sale",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15309,7 +15309,7 @@
       "kind": "sale",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15337,14 +15337,14 @@
       "kind": "rent",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
@@ -15386,7 +15386,7 @@
       "kind": "sale",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:37:52.794150+00:00",
+      "checkedAt": "2026-12-25T10:40:51.037525+00:00",
       "complete": true
     },
     {
@@ -15498,7 +15498,7 @@
       "kind": "rent",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-25T02:38:41.166733+00:00",
+      "checkedAt": "2026-12-25T10:40:57.530453+00:00",
       "complete": true
     },
     {
