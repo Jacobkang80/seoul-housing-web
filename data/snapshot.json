@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-29T04:14:26.333Z",
-  "lastAttempt": "2026-12-29T04:14:57.075Z",
+  "lastAttempt": "2026-12-29T17:20:22.589Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -1831,11 +1831,11 @@
       "district": "강남구",
       "month": "2026-11",
       "sale": 31.432353,
-      "rent": 11.425971,
+      "rent": 11.39778,
       "saleCount": 34,
-      "rentCount": 156,
+      "rentCount": 157,
       "saleSumManwon": 10687000,
-      "rentSumManwon": 17824515,
+      "rentSumManwon": 17894515,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -5527,11 +5527,11 @@
       "district": "동작구",
       "month": "2026-11",
       "sale": 17.041071,
-      "rent": 8.256235,
+      "rent": 8.264552,
       "saleCount": 28,
-      "rentCount": 128,
+      "rentCount": 127,
       "saleSumManwon": 4771500,
-      "rentSumManwon": 10567981,
+      "rentSumManwon": 10495981,
       "source": "https://land.seoul.go.kr/land/rtms/transactionInfo.do",
       "rentSource": "https://data.seoul.go.kr/dataList/OA-21276/S/1/datasetView.do",
       "metric": "apt84_monthly_mean",
@@ -14854,14 +14854,14 @@
       "kind": "rent",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
@@ -14931,7 +14931,7 @@
       "kind": "sale",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -14973,14 +14973,14 @@
       "kind": "rent",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
@@ -15001,7 +15001,7 @@
       "kind": "rent",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
@@ -15057,7 +15057,7 @@
       "kind": "sale",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15197,7 +15197,7 @@
       "kind": "sale",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15225,7 +15225,7 @@
       "kind": "sale",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15281,7 +15281,7 @@
       "kind": "sale",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15295,7 +15295,7 @@
       "kind": "sale",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15309,7 +15309,7 @@
       "kind": "sale",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15337,14 +15337,14 @@
       "kind": "rent",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
       "kind": "rent",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
@@ -15386,7 +15386,7 @@
       "kind": "sale",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:26.333965+00:00",
+      "checkedAt": "2026-12-29T17:19:21.785714+00:00",
       "complete": true
     },
     {
@@ -15498,7 +15498,7 @@
       "kind": "rent",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2026-12-29T04:14:37.716098+00:00",
+      "checkedAt": "2026-12-29T17:19:29.007329+00:00",
       "complete": true
     },
     {
