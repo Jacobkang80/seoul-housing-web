@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-31T02:47:04.303Z",
-  "lastAttempt": "2027-01-01T02:47:17.135Z",
+  "lastAttempt": "2027-01-01T11:13:42.460Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -15546,13 +15546,13 @@
     },
     {
       "kind": "sale",
-      "district": "강남구",
+      "district": "서초구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
     {
       "kind": "sale",
-      "district": "서초구",
+      "district": "강남구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
@@ -15564,13 +15564,19 @@
     },
     {
       "kind": "sale",
+      "district": "동작구",
+      "year": 2027,
+      "error": "Official annual XLS response changed"
+    },
+    {
+      "kind": "sale",
       "district": "마포구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
     {
       "kind": "sale",
-      "district": "동작구",
+      "district": "성동구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
@@ -15581,10 +15587,10 @@
       "error": "Official annual XLS response changed"
     },
     {
-      "kind": "sale",
-      "district": "성동구",
+      "kind": "rent",
+      "district": "강남구",
       "year": 2027,
-      "error": "Official annual XLS response changed"
+      "error": "Rent XLS response changed"
     },
     {
       "kind": "rent",
@@ -15600,19 +15606,7 @@
     },
     {
       "kind": "rent",
-      "district": "강남구",
-      "year": 2027,
-      "error": "Rent XLS response changed"
-    },
-    {
-      "kind": "rent",
       "district": "용산구",
-      "year": 2027,
-      "error": "Rent XLS response changed"
-    },
-    {
-      "kind": "rent",
-      "district": "마포구",
       "year": 2027,
       "error": "Rent XLS response changed"
     },
@@ -15624,7 +15618,7 @@
     },
     {
       "kind": "rent",
-      "district": "광진구",
+      "district": "마포구",
       "year": 2027,
       "error": "Rent XLS response changed"
     },
@@ -15634,10 +15628,16 @@
       "year": 2027,
       "error": "Rent XLS response changed"
     },
+    {
+      "kind": "rent",
+      "district": "광진구",
+      "year": 2027,
+      "error": "Rent XLS response changed"
+    },
     "일부 연도·지역 원자료 미확인"
   ],
   "sourceStatus": {
-    "prices": "partial",
+    "prices": "stale",
     "announcements": "partial",
     "listings": "not_connected"
   },
