@@ -5,7 +5,7 @@
   "areaMin": 84,
   "areaMaxExclusive": 85,
   "updated": "2026-12-31T02:47:04.303Z",
-  "lastAttempt": "2027-01-01T11:13:42.460Z",
+  "lastAttempt": "2027-01-02T02:43:43.310Z",
   "monthly84": [
     {
       "district": "강남구",
@@ -14931,7 +14931,7 @@
       "kind": "sale",
       "district": "성동구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15057,7 +15057,7 @@
       "kind": "sale",
       "district": "송파구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15197,7 +15197,7 @@
       "kind": "sale",
       "district": "광진구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15225,7 +15225,7 @@
       "kind": "sale",
       "district": "용산구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15281,7 +15281,7 @@
       "kind": "sale",
       "district": "동작구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15295,7 +15295,7 @@
       "kind": "sale",
       "district": "마포구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15309,7 +15309,7 @@
       "kind": "sale",
       "district": "서초구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15386,7 +15386,7 @@
       "kind": "sale",
       "district": "강남구",
       "year": 2026,
-      "checkedAt": "2027-01-01T02:46:28.593655+00:00",
+      "checkedAt": "2027-01-02T02:42:53.261684+00:00",
       "complete": true
     },
     {
@@ -15540,7 +15540,7 @@
   "coverageErrors": [
     {
       "kind": "sale",
-      "district": "송파구",
+      "district": "강남구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
@@ -15552,13 +15552,7 @@
     },
     {
       "kind": "sale",
-      "district": "강남구",
-      "year": 2027,
-      "error": "Official annual XLS response changed"
-    },
-    {
-      "kind": "sale",
-      "district": "용산구",
+      "district": "송파구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
@@ -15570,13 +15564,13 @@
     },
     {
       "kind": "sale",
-      "district": "마포구",
+      "district": "용산구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
     {
       "kind": "sale",
-      "district": "성동구",
+      "district": "마포구",
       "year": 2027,
       "error": "Official annual XLS response changed"
     },
@@ -15587,8 +15581,14 @@
       "error": "Official annual XLS response changed"
     },
     {
+      "kind": "sale",
+      "district": "성동구",
+      "year": 2027,
+      "error": "Official annual XLS response changed"
+    },
+    {
       "kind": "rent",
-      "district": "강남구",
+      "district": "서초구",
       "year": 2027,
       "error": "Rent XLS response changed"
     },
@@ -15600,7 +15600,7 @@
     },
     {
       "kind": "rent",
-      "district": "서초구",
+      "district": "강남구",
       "year": 2027,
       "error": "Rent XLS response changed"
     },
@@ -15637,7 +15637,7 @@
     "일부 연도·지역 원자료 미확인"
   ],
   "sourceStatus": {
-    "prices": "stale",
+    "prices": "partial",
     "announcements": "partial",
     "listings": "not_connected"
   },
